@@ -1,0 +1,18 @@
+@'
+.venv_foodtrend/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+data/raw/
+data/parquet/
+backup_benchmark/
+*.parquet
+*.zip
+*.7z
+.env
+.streamlit/secrets.toml
+'@ | Set-Content -Encoding ascii .gitignore

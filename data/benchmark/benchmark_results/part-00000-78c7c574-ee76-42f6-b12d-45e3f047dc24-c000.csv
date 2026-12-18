@@ -1,0 +1,10 @@
+operation,format,execution_time
+Count,CSV,64.27543872500003
+Count,Parquet,1.5485155370000332
+Count,Partitioned Parquet,0.7817391963333952
+Filter,CSV,171.62757478733343
+Filter,Parquet,1.1318434766667451
+Filter,Partitioned Parquet,0.3461270223333486
+GroupBy,CSV,198.8594796410001
+GroupBy,Parquet,15.532756087000053
+GroupBy,Partitioned Parquet,15.258199403000011

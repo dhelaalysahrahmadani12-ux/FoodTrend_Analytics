@@ -1,0 +1,15 @@
+.venv_foodtrend/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+data/parquet/
+backup_benchmark/
+*.parquet
+*.zip
+.env
+.streamlit/secrets.toml
+*.crc
+_SUCCESS
+*.crc
+_SUCCESS
