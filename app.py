@@ -1,3 +1,4 @@
+import pandas as pd
 import streamlit as st
 import plotly.graph_objects as go
 import csv
@@ -257,7 +258,7 @@ if page == "Overview":
             "total_sales",
             "Monthly Food Sales Trend"
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     categories = load_data(
@@ -277,7 +278,7 @@ if page == "Overview":
             "total_sales",
             "Top 10 Food Categories"
         ),
-        use_container_width=True
+        width="stretch"
     )
 
 # ==========================================
@@ -339,7 +340,7 @@ elif page == "Food Categories":
                 "total_sales",
                 "Food Category Performance"
             ),
-            use_container_width=True
+            width="stretch"
         )
 
         fig = go.Figure(
@@ -359,7 +360,7 @@ elif page == "Food Categories":
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
         st.subheader("Category Data")
@@ -423,7 +424,7 @@ elif page == "Sales Trends":
             "total_sales",
             "Monthly Sales Trend"
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     yearly = sorted(
@@ -439,7 +440,7 @@ elif page == "Sales Trends":
             "Yearly Sales Comparison",
             "#3B82F6"
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     st.info(
@@ -487,7 +488,7 @@ elif page == "City & Promotion":
             "Top Cities by Sales",
             "#3B82F6"
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     st.divider()
@@ -511,7 +512,7 @@ elif page == "City & Promotion":
             "average_sales",
             "Average Sales by Promotion Status"
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     st.table(promotion)
@@ -591,7 +592,7 @@ elif page == "Performance Benchmarking":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Execution Time & Speedup")
@@ -669,7 +670,7 @@ elif page == "Performance Benchmarking":
 
     st.plotly_chart(
         fig2,
-        use_container_width=True
+        width="stretch"
     )
 
     st.table(engine)
@@ -723,7 +724,7 @@ elif page == "Resource Monitoring":
             "ram_used_gb",
             "RAM Usage During PySpark Processing"
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     st.plotly_chart(
@@ -733,7 +734,7 @@ elif page == "Resource Monitoring":
             "cpu_percent",
             "CPU Usage During PySpark Processing"
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     st.caption(
@@ -789,7 +790,7 @@ elif page == "Resource Monitoring":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.metric(

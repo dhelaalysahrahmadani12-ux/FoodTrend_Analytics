@@ -126,18 +126,30 @@ menggunakan PySpark, tanpa memuat seluruh dataset mentah.
 
 ## 9. Repository Structure
 
-    FoodTrend-Analytics/
-    ├── .streamlit/
-    ├── data/
-    │   ├── analytics/
-    │   ├── benchmark/
-    │   └── visualization/
-    ├── notebooks/
-    │   └── FoodTrend_Analytics.ipynb
-    ├── app.py
-    ├── requirements.txt
-    ├── .gitignore
-    └── README.md
+- .streamlit/
+- data/analytics/
+- data/benchmark/
+- data/visualization/
+- docs/
+- notebooks/
+- app.py
+- requirements.txt
+- README.md
+
+### Project Notebooks
+
+- [Data Engineering](notebooks/01_Data_Engineering.ipynb)
+- [ETL Pipeline](notebooks/02_ETL_Pipeline.ipynb)
+- [Performance Benchmarking](notebooks/03_Performance_Benchmarking.ipynb)
+- [Dashboard Analytics](notebooks/04_Dashboard_Analytics.ipynb)
+- [Main Pipeline](notebooks/FoodTrend_Analytics.ipynb)
+
+### Technical Documentation
+
+- [System Architecture](docs/System_Architecture.md)
+- [Dashboard Testing](docs/Dashboard_Testing.md)
+- [Integration Testing](docs/Integration_Testing.md)
+- [Team Logbook](docs/Logbook.md)
 
 ## 10. How to Run
 
@@ -192,3 +204,22 @@ pengolahan Big Data menggunakan PySpark terhadap lebih dari
 97 juta catatan penjualan makanan serta menghasilkan
 visualisasi dan evaluasi performa penyimpanan data.
 
+
+
+## 14. System Integration and Testing
+
+Integration Lead: Jeremia Sipayung
+
+| Test | Result |
+|---|---|
+| Python environment | PASS |
+| Dependency validation | PASS |
+| Application syntax | PASS |
+| Dashboard startup | PASS |
+| Dashboard pages | 6/6 PASS |
+| Category filter | PASS |
+| Year filter | PASS |
+| City slider | PASS |
+
+Detailed source-data reconciliation and full pipeline
+reproducibility require separate validation.
